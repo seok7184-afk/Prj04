@@ -42,7 +42,8 @@ public class TestFunc01 {
 		process();
 		output();
 	}
-
+	
+	// input()
 	private static void input() {
 		System.out.println("input");
 		Scanner  in  =  new Scanner(System.in);
@@ -55,7 +56,8 @@ public class TestFunc01 {
 		eng          =  Integer.parseInt(li[3].trim());
 		mat          =  Integer.parseInt(li[4].trim());
 	}
-
+	
+	// process
 	private static void process() {
 		System.out.println("process");
 		tot = kor + eng + mat;
@@ -63,7 +65,8 @@ public class TestFunc01 {
 		// grade
 		
 	}
-
+	
+	// output
 	private static void output() {
 		System.out.println("output");
 		System.out.println("번호 이름 총점 평균 등급");
